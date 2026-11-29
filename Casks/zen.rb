@@ -2,8 +2,8 @@
 # Brewfile must reference it as servitola/tap/zen, never a bare "zen": the core cask
 # would replace this build and drop its policies.json (2026-08-30).
 cask "zen" do
-  version "1.24.3b-20261122.a127b1d"
-  sha256 "6baeab4fbc6dadadefe4dc81dd294716a07b740dcaee14a2191a081ec38f2c10"
+  version "1.25b-20261129.1c7e1df"
+  sha256 "733f6b697f61a032d111b400138aa12421a17356f93c7f13561f62928735f448"
 
   url "https://github.com/servitola/zen-browser/releases/download/v#{version}/Zen-#{version}.zip"
   name "Zen Browser"

@@ -2,8 +2,8 @@
 # The Brewfile must reference it as servitola/tap/hammerspoon and the official
 # `cask "hammerspoon"` must stay out, or `brew bundle` reinstalls the upstream build over this one.
 cask "hammerspoon" do
-  version "1.1.1-20261025.21492aa"
-  sha256 "acaa898ba3fe003b738a6bea726cdecff06a74643a3cf3a9112539489ad05472"
+  version "1.1.1-20261129.cd0fab1"
+  sha256 "40df1aa0d25a08e1ecf968f4a34499138b6a45ffa4042290ac273387c646cd6e"
 
   url "https://github.com/servitola/hammerspoon/releases/download/v#{version}/Hammerspoon-#{version}.zip"
   name "Hammerspoon"

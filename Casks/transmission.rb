@@ -1,6 +1,6 @@
 cask "transmission" do
-  version "4.2.0-dev.20261128.f6d6c7f"
-  sha256 "1601eb85c2c2302d733490f0136d09c95fe7294e3d81be338c2107a2c87fef38"
+  version "4.2.0-dev.20261130.3421279"
+  sha256 "6ed163d6669bb39d65627a46dbe4e48d6cf899b57b350ebbaa4d69075e1ceeb6"
 
   url "https://github.com/servitola/transmission/releases/download/v#{version}/Transmission-#{version}.zip"
   name "Transmission"

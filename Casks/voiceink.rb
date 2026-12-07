@@ -1,7 +1,7 @@
 # Same token as homebrew/cask's voiceink on purpose: same app, our fork's build (see README).
 cask "voiceink" do
-  version "2.27-20261118.cc04dc1"
-  sha256 "95d3f4300ebe3c415abecd48d1f007d81828f6524567482f34406a523768f433"
+  version "2.27-20261207.64e7fcb"
+  sha256 "f4d340c669dc3f6831583b6d67eb7d0f5e943880c2c4d9758fcdf5cf4ab41dca"
 
   url "https://github.com/servitola/VoiceInk/releases/download/v#{version}/VoiceInk-#{version}.zip"
   name "VoiceInk"
